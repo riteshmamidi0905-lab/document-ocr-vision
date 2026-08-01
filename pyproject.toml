@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docvision"
+version = "0.1.0"
+description = "Document OCR & vision: OpenCV preprocessing, layout analysis, Tesseract OCR, structured field extraction, CER/WER metrics, and an optional Google Cloud Vision backend."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ritesh Mamidi" }]
+keywords = ["ocr", "tesseract", "opencv", "document-ai", "computer-vision",
+            "information-extraction", "google-cloud"]
+dependencies = ["numpy>=1.23", "opencv-python>=4.5", "pytesseract>=0.3",
+                "Pillow>=9.0", "matplotlib>=3.6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+cloud = ["google-cloud-vision>=3.0"]
+
+[tool.setuptools.packages.find]
+include = ["docvision*"]
