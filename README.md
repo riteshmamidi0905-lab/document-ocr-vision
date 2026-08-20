@@ -1,3 +1,5 @@
+> **▶ [Live demo](https://riteshmamidi0905-lab.github.io/demos/document-ocr-vision.html)** — the interactive extraction dashboard (pipeline stages, extracted fields, OCR quality) this project generates.
+
 # Document OCR & Vision (`docvision`)
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
